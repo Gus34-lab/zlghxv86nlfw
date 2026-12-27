@@ -1,5 +1,5 @@
 // The Treehouse offline cache. The version changes whenever the app changes.
-const V='th-d67a6cabba',SIZE=13810599,FILES=['manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'];
+const V='th-e388da9685',SIZE=17666218,FILES=['manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png'];
 const post=async m=>{for(const c of await self.clients.matchAll({includeUncontrolled:true,type:'window'}))c.postMessage(m);};
 async function page(){const r=await fetch('index.html',{cache:'reload'});if(!r.ok||r.redirected)throw new Error('bad index');
   const rd=r.body.getReader(),parts=[];let got=0,last=0;post({t:'progress',p:0});
